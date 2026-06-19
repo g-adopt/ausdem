@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ausdem"
+dynamic = ["version"]
+description = "Fetch Australian Digital Elevation Model (DEM) data from Geoscience Australia WCS services as xarray arrays."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Sia Ghelichkhan", email = "ghelichkhani.siavash@gmail.com" }]
+license = { text = "MIT" }
+keywords = ["DEM", "elevation", "SRTM", "LiDAR", "Australia", "Geoscience Australia", "WCS"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = [
+    "requests>=2.25",
+    "numpy",
+    "xarray",
+    "rioxarray",
+    "rasterio",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+dev = ["pytest", "build", "twine", "ruff", "matplotlib"]
+
+[project.scripts]
+ausdem = "ausdem.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/g-adopt/ausdem"
+Repository = "https://github.com/g-adopt/ausdem"
+Issues = "https://github.com/g-adopt/ausdem/issues"
+Changelog = "https://github.com/g-adopt/ausdem/blob/main/CHANGELOG.md"
+"Data source" = "https://www.ga.gov.au/scientific-topics/national-location-information/digital-elevation-data"
+
+[tool.setuptools.dynamic]
+version = { attr = "ausdem.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["ausdem*"]
+
+[tool.pytest.ini_options]
+markers = ["network: test that hits the live GA WCS service"]
+
+[tool.ruff]
+line-length = 88

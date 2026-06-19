@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ausdem: Australian DEM data from Geoscience Australia as xarray arrays"
+abstract: >-
+  ausdem fetches Australian Digital Elevation Model (DEM) data from Geoscience
+  Australia's public Web Coverage Services straight into Python as georeferenced
+  xarray arrays, requesting only the bounding box you ask for.
+type: software
+authors:
+  - family-names: Ghelichkhan
+    given-names: Sia
+    orcid: "https://orcid.org/0000-0002-1316-3170"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/g-adopt/ausdem"
+url: "https://github.com/g-adopt/ausdem"
+keywords:
+  - DEM
+  - elevation
+  - SRTM
+  - LiDAR
+  - Australia
+  - Geoscience Australia
+  - WCS

@@ -1,0 +1,22 @@
+{
+  "title": "ausdem: Australian DEM data from Geoscience Australia as xarray arrays",
+  "description": "ausdem fetches Australian Digital Elevation Model (DEM) data from Geoscience Australia's public Web Coverage Services straight into Python as georeferenced xarray arrays, requesting only the bounding box you ask for.",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ghelichkhan, Sia",
+      "orcid": "0000-0002-1316-3170"
+    }
+  ],
+  "keywords": [
+    "DEM",
+    "elevation",
+    "SRTM",
+    "LiDAR",
+    "Australia",
+    "Geoscience Australia",
+    "WCS"
+  ]
+}
